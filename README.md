@@ -1,13 +1,53 @@
-# Damian Swiney
+<p align="center">
+  <img src="assets/banner.svg" alt="Damian Swiney: a cartoon seal balancing a ball under a dusk sky" width="100%">
+</p>
 
-Third-year Software Engineering student at Neumont University. Most of my work is systems and backend: a Rust kernel, Go microservices, and serverless AWS apps. I also ship the frontends that sit on top of them.
+<p align="center">
+  <a href="https://xd-dbug.github.io"><img src="https://img.shields.io/badge/Portfolio-xd--dbug.github.io-ff8fb4?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/damian-swiney-4251b0292/"><img src="https://img.shields.io/badge/LinkedIn-7b3f8c?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-xd--dbug.github.io-222222?style=flat&logo=githubpages&logoColor=white)](https://xd-dbug.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damian-swiney-4251b0292/)
+## hey, I'm Damian 👋
+
+I'm a Software Engineering student at Neumont who builds things mostly to see if I can. That's how I ended up writing my own operating system. I like solving problems I run into in real life, and I like learning whatever it takes to solve them.
+
+```text
+seal> fetch
+
+                   ___
+                 //   \\       damian@github
+                ||=====||      -------------
+                 \\___//       OS         SealOS (my own kernel)
+                  ./O          Why        wanted to see if I could
+              ___/ //|\\       Uni        SWE @ Neumont
+             / o    /}         Learning   cloud engineering
+            (       /          Likes      fixing problems I run into
+            \      /                      and learning new stuff
+            |     (            Loves      seals (all of them)
+            |      \           Anime      Bleach, Shangri-La Frontier
+            )       \          Uptime     still compiling...
+           /         \
+         /            )
+       /              |
+     //             / /
+   /       ___(    ,| \
+ /       /    \     |  \
+(      /  /   /\     \  \
+\\   /___ _-_//'|     |  |
+ \\_______-/     \     \  \
+                  \-_-_-_-_-
+```
+
+### 🌸 right now
+
+- ☁️ learning **cloud engineering** (lots of Lambdas lately)
+- 🦭 teaching **SealOS** to run more than one program at a time
+- 🧩 turning everyday annoyances into side projects (see: [Virtual Line](https://github.com/xd-dbug/virtual-line), because lines are too long)
+- 📺 watching **Bleach** and **Shangri-La Frontier**
 
 ---
 
-## Featured
+## 🦭 featured
 
 ### [SealOS](https://github.com/xd-dbug/SealOS): an x86_64 kernel in Rust
 My capstone. A hobby kernel that boots via UEFI into its own shell, built one layer at a time.
@@ -42,7 +82,7 @@ Five services behind an Nginx gateway, each with its own datastore.
 
 ---
 
-## More projects
+## 📦 more stuff I've built
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -55,10 +95,13 @@ Five services behind an Nginx gateway, each with its own datastore.
 
 ---
 
-## Tech
+## 🛠️ tools I reach for
 
-**Primary:** Rust · Go · C# · Python
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,go,cs,py,js,react,java,elixir,cpp&theme=dark" alt="Rust, Go, C#, Python, JavaScript, React, Java, Elixir, C++"><br>
+  <img src="https://skillicons.dev/icons?i=aws,docker,postgres,redis,rabbitmq,githubactions,linux,neovim&theme=dark" alt="AWS, Docker, PostgreSQL, Redis, RabbitMQ, GitHub Actions, Linux, Neovim">
+</p>
 
-**Also:** JavaScript/React · Java · Elixir · SQL · C++
+---
 
-**Infra & tools:** AWS (Lambda, DynamoDB, SQS, SAM) · Docker · PostgreSQL · Redis · RabbitMQ · QEMU · GitHub Actions
+<p align="center">🦭 thanks for stopping by! 🌸</p>
