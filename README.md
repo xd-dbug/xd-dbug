@@ -2,9 +2,6 @@
   <img src="assets/banner.svg" alt="Damian Swiney: a cartoon seal balancing a ball under a dusk sky" width="100%">
 </p>
 
-<p align="center">
-  <img src="assets/aizen.gif" alt="Aizen from Bleach" width="480">
-</p>
 
 <p align="center">
   <a href="https://xd-dbug.github.io"><img src="https://img.shields.io/badge/Portfolio-xd--dbug.github.io-ff8fb4?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
@@ -42,13 +39,15 @@ seal> fetch
                   \-_-_-_-_-
 ```
 
+
+
 ### 🌸 right now
 
 - ☁️ learning **cloud engineering** (AWS and Google Cloud)
 - 🦭 teaching **SealOS** to run more than one program at a time
-- 🧩 turning everyday annoyances into side projects (see: [Virtual Line](https://github.com/xd-dbug/virtual-line), because lines are too long)
+- 🧩 turning everyday annoyances into side projects(see: [Virtual Line](https://github.com/xd-dbug/virtual-line), because lines are too long) 
+ 
 
----
 
 ## 🦭 featured
 
@@ -85,7 +84,9 @@ Five services behind an Nginx gateway, each with its own datastore.
 
 ---
 
-## 📦 more stuff I've built
+
+
+## 📦 more stuff I've built <p align="left"><img src="assets/aizen.gif" alt="Aizen from Bleach"></p>
 
 | Project | What it does | Stack |
 |---|---|---|
