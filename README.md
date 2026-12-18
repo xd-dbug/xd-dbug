@@ -1,70 +1,64 @@
 # Damian Swiney
 
-![Profile views](https://komarev.com/ghpvc/?username=xd-dbug&color=grey&style=flat)
+Third-year Software Engineering student at Neumont University. Most of my work is systems and backend: a Rust kernel, Go microservices, and serverless AWS apps. I also ship the frontends that sit on top of them.
 
-Third-year Software Engineering student at Neumont University. I build backend services, desktop tools, and web apps — and lately, an operating system — usually in whatever language fits the project best.
-
-Currently working with: **Rust · Go · Java · Python · JavaScript · SQL · C# · C++**
-
----
-
-## Currently building
-
-- **[SealOS](https://github.com/xd-dbug/Capstone)** — a hobby x86_64 kernel in Rust (capstone). UEFI boot, higher-half paging, a kernel heap, and a preemptive round-robin scheduler are working; Ring 3, syscalls, and a shell are next.
-
----
-
-## Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [SealOS](https://github.com/xd-dbug/Capstone) | x86_64 kernel with UEFI boot, paging, heap allocator, and preemptive kernel threads, tested in QEMU | Rust, QEMU |
-| [Food Ordering System](https://github.com/xd-dbug/RestaurntService) | Microservices food ordering platform with async messaging, service discovery, and API gateway | Go, PostgreSQL, Redis, RabbitMQ, Docker |
-| [RetroGameAPI](https://github.com/xd-dbug/RetroGameAPI) | RESTful API for retro game data | Go |
-| [Elden Ring Tracker](https://github.com/xd-dbug/elden-ring-tracker) | Mobile-friendly playthrough tracker with CI deploy to GitHub Pages | React, Vite, Vitest |
-| [Notes App](https://github.com/xd-dbug/CSC360) | GTK# notes app built around Strategy, Observer, and Singleton patterns | C#, GTK#, .NET |
-| [API Dashboard](https://github.com/xd-dbug/API-Dashboard) | Cross-platform desktop API viewer | C#, GTK#, .NET |
-| [StudyBug](https://github.com/LissAponte/PRO150-SC2) | Collaborative study rooms with real-time chat | React, JavaScript |
-| [Knucklebones](https://github.com/SmartDude18/knucklebones) | Group project showcasing waterfall methodology | Bun, JavaScript |
-
----
-
-## Tech stack
-
-**Languages**
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-
-**Frameworks & tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=flat&logo=bun&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
-![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=flat&logo=qemu&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-## GitHub stats
-
-![Damian's GitHub stats](https://github-readme-stats.vercel.app/api?username=xd-dbug&show_icons=true&hide_border=true&theme=default)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xd-dbug&layout=compact&hide_border=true&theme=default)
-
----
-
-## Connect
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-xd--dbug.github.io-222222?style=flat&logo=githubpages&logoColor=white)](https://xd-dbug.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damian-swiney-4251b0292/)
+
+---
+
+## Featured
+
+### [SealOS](https://github.com/xd-dbug/SealOS): an x86_64 kernel in Rust
+My capstone. A hobby kernel that boots via UEFI into its own shell, built one layer at a time.
+
+- Higher-half kernel with paging, a physical frame allocator, and a kernel heap
+- Preemptive round-robin scheduler on a naked-asm context switch
+- Ring 3 user programs: an ELF loader that treats binaries as untrusted input and enforces W^X, plus `syscall`/`sysret` entry with every user pointer validated
+- A supervised `seal>` shell (`ps`, `kill`, `fetch`, even hangman) that restarts itself after a crash
+- 146 tests that boot real kernel images in QEMU, plus a five-minute stress run that checks for leaks
+
+**Next:** per-process address spaces, so the shell can launch other programs.
+
+`Rust` `QEMU` `UEFI`
+
+### [Virtual Line](https://github.com/xd-dbug/virtual-line): a live queue you open with a QR code
+For office hours, the printer, or advising. The owner opens a line and shows a QR code. People scan it, join, and watch their place update live. Built for the Neumont Coding Jam. **[Live demo](https://d2gx1u52db8j16.cloudfront.net)**
+
+- Fully serverless: 14 Lambdas and a single-table DynamoDB design, all defined in one AWS SAM template
+- Live updates over a WebSocket API, and Web Push alerts that arrive even when the phone is locked
+- Wait-time estimates from a rolling average of recent handoffs; no accounts, just per-device tokens
+
+`Node.js` `AWS Lambda` `DynamoDB` `API Gateway` `CloudFront`
+
+### [Food Ordering System](https://github.com/xd-dbug/RestaurntService): Go microservices
+Five services behind an Nginx gateway, each with its own datastore.
+
+- `order.created` events go out over RabbitMQ to a notification service
+- Eureka service discovery and JWT auth
+- Docker Compose brings everything up in order, gated on health checks
+
+`Go` `Gin` `PostgreSQL` `Redis` `RabbitMQ` `Docker`
+
+---
+
+## More projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Conference Clash Resolver](https://github.com/xd-dbug/cnh-hackathon) | Hackathon build: finds conflicts among the KubeCon talks you star and suggests similar talks that don't conflict, using hybrid semantic search over 328 talks. Traced with OpenTelemetry. | React, Node, Elasticsearch, OpenTelemetry, Kubernetes |
+| [Polticool](https://github.com/thenatespack/politicool) | Utah voter guide that grades candidates' promises against their voting records. Team project; I built the LiveView frontend: scorecard, compare, ballot, and live-research pages, plus the design system. | Elixir, Phoenix LiveView |
+| [Recipe Sharing + AI Meal Planner](https://github.com/xd-dbug/PRO305) | Team cloud project, where I was the main contributor. Recipe CRUD and auth on Lambda, plus an async SQS → Claude meal-plan pipeline. | Python, AWS Lambda, SQS, RDS, React |
+| [RetroGameAPI](https://github.com/xd-dbug/RetroGameAPI) | RESTful API for retro game data | Go |
+| [Elden Ring Tracker](https://github.com/xd-dbug/elden-ring-tracker) | Mobile-friendly playthrough tracker that CI deploys to GitHub Pages | React, Vite, Vitest |
+| [Notes App](https://github.com/xd-dbug/CSC360) | Desktop notes app built around the Strategy, Observer, and Singleton patterns | C#, GTK#, .NET |
+
+---
+
+## Tech
+
+**Primary:** Rust · Go · C# · Python
+
+**Also:** JavaScript/React · Java · Elixir · SQL · C++
+
+**Infra & tools:** AWS (Lambda, DynamoDB, SQS, SAM) · Docker · PostgreSQL · Redis · RabbitMQ · QEMU · GitHub Actions
