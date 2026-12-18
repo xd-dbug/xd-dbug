@@ -1,12 +1,19 @@
 <p align="center">
+  <img src="assets/banner.svg" alt="Damian Swiney: a cartoon seal balancing a ball under a dusk sky" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/aizen.gif" alt="Aizen from Bleach" width="480">
+</p>
+
+<p align="center">
   <a href="https://xd-dbug.github.io"><img src="https://img.shields.io/badge/Portfolio-xd--dbug.github.io-ff8fb4?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/damian-swiney-4251b0292/"><img src="https://img.shields.io/badge/LinkedIn-7b3f8c?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-
 ## Hai, I'm Damian
 
-I'm a Software Engineering student at Neumont University! A lot of what I built is too prove that I can. That's how I ended up writing my own operating system! I like solving problems I run into in real life, and I like learning whatever it takes to solve them.
+I'm a Software Engineering student at Neumont University! A lot of what I build is to prove that I can. That's how I ended up writing my own operating system! I like solving problems I run into in real life, and I like learning whatever it takes to solve them.
 
 ```text
 seal> fetch
@@ -18,11 +25,11 @@ seal> fetch
                   ./O          Why        I want to build my stupid ideas someday
               ___/ //|\\       Uni        SWE @ Neumont
              / o    /}         Learning   cloud engineering, chess, PHP
-            (       /          Loves      Pinnipeds, Anime, Electronics, Fixing problems I run into      
-            \      /           Anime      Bleach, Shangri-La Frontier, Overlord           
-            |     (            Uptime     still compiling...
-            |      \           
-            )       \          
+            (       /          Loves      Pinnipeds, Anime, Electronics,
+            \      /                      fixing problems I run into
+            |     (            Anime      Bleach, Shangri-La Frontier, Overlord
+            |      \           Uptime     still compiling...
+            )       \
            /         \
          /            )
        /              |
@@ -40,6 +47,7 @@ seal> fetch
 - ☁️ learning **cloud engineering** (AWS and Google Cloud)
 - 🦭 teaching **SealOS** to run more than one program at a time
 - 🧩 turning everyday annoyances into side projects (see: [Virtual Line](https://github.com/xd-dbug/virtual-line), because lines are too long)
+
 ---
 
 ## 🦭 featured
