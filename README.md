@@ -1,15 +1,12 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Damian Swiney: a cartoon seal balancing a ball under a dusk sky" width="100%">
-</p>
-
-<p align="center">
   <a href="https://xd-dbug.github.io"><img src="https://img.shields.io/badge/Portfolio-xd--dbug.github.io-ff8fb4?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/damian-swiney-4251b0292/"><img src="https://img.shields.io/badge/LinkedIn-7b3f8c?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
-## hey, I'm Damian 👋
 
-I'm a Software Engineering student at Neumont who builds things mostly to see if I can. That's how I ended up writing my own operating system. I like solving problems I run into in real life, and I like learning whatever it takes to solve them.
+## Hai, I'm Damian
+
+I'm a Software Engineering student at Neumont University! A lot of what I built is too prove that I can. That's how I ended up writing my own operating system! I like solving problems I run into in real life, and I like learning whatever it takes to solve them.
 
 ```text
 seal> fetch
@@ -17,15 +14,15 @@ seal> fetch
                    ___
                  //   \\       damian@github
                 ||=====||      -------------
-                 \\___//       OS         SealOS (my own kernel)
-                  ./O          Why        wanted to see if I could
+                 \\___//       OS         Arch Linux
+                  ./O          Why        I want to build my stupid ideas someday
               ___/ //|\\       Uni        SWE @ Neumont
-             / o    /}         Learning   cloud engineering
-            (       /          Likes      fixing problems I run into
-            \      /                      and learning new stuff
-            |     (            Loves      seals (all of them)
-            |      \           Anime      Bleach, Shangri-La Frontier
-            )       \          Uptime     still compiling...
+             / o    /}         Learning   cloud engineering, chess, PHP
+            (       /          Loves      Pinnipeds, Anime, Electronics, Fixing problems I run into      
+            \      /           Anime      Bleach, Shangri-La Frontier, Overlord           
+            |     (            Uptime     still compiling...
+            |      \           
+            )       \          
            /         \
          /            )
        /              |
@@ -40,11 +37,9 @@ seal> fetch
 
 ### 🌸 right now
 
-- ☁️ learning **cloud engineering** (lots of Lambdas lately)
+- ☁️ learning **cloud engineering** (AWS and Google Cloud)
 - 🦭 teaching **SealOS** to run more than one program at a time
 - 🧩 turning everyday annoyances into side projects (see: [Virtual Line](https://github.com/xd-dbug/virtual-line), because lines are too long)
-- 📺 watching **Bleach** and **Shangri-La Frontier**
-
 ---
 
 ## 🦭 featured
@@ -98,8 +93,8 @@ Five services behind an Nginx gateway, each with its own datastore.
 ## 🛠️ tools I reach for
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,go,cs,py,js,react,java,elixir,cpp&theme=dark" alt="Rust, Go, C#, Python, JavaScript, React, Java, Elixir, C++"><br>
-  <img src="https://skillicons.dev/icons?i=aws,docker,postgres,redis,rabbitmq,githubactions,linux,neovim&theme=dark" alt="AWS, Docker, PostgreSQL, Redis, RabbitMQ, GitHub Actions, Linux, Neovim">
+  <img src="https://skillicons.dev/icons?i=rust,go,cs,py,js,react,elixir,flutter&theme=dark" alt="Rust, Go, C#, Python, JavaScript, React, Elixir, Flutter"><br>
+  <img src="https://skillicons.dev/icons?i=aws,docker,postgres,githubactions,linux,neovim&theme=dark" alt="AWS, Docker, PostgreSQL, GitHub Actions, Linux, Neovim">
 </p>
 
 ---
