@@ -25,7 +25,7 @@ seal> fetch
             (       /          Loves      Pinnipeds, Anime, Electronics,
             \      /                      fixing problems I run into
             |     (            Anime      Bleach, Shangri-La Frontier, Overlord
-            |      \           Uptime     20 years, 52 days
+            |      \           Uptime     20 years, 53 days
             )       \
            /         \
          /            )
